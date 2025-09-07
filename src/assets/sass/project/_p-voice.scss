@@ -1,0 +1,140 @@
+@use "../global/index" as *;
+.p-voice {
+  background: $beige;
+}
+
+
+.p-voice__title {
+  letter-spacing: 0.05em;
+  column-gap: rem(17);
+}
+
+.p-voice__content {
+  margin-block-start: rem(30);
+}
+
+.p-voice__swiper-container {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw) auto;
+  @include mq("m") {
+    margin-block-start: rem(60);
+    width: 100%;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: rem(75);
+  }
+}
+
+.p-voice__swiper {
+  @include mq("m") {
+    display: contents;
+  }
+}
+
+.p-voice__swiper-wrapper {
+  padding-block-end: rem(10);
+  @include mq("m") {
+    display: contents;
+  }
+}
+
+.p-voice__swiper-slide {
+  padding-inline: rem(20);
+  @include mq("m") {
+    display: contents;
+  }
+}
+
+.p-voice__card {
+  max-width: 500px;
+  margin-inline: auto;
+  padding-block: rem(30);
+  padding-inline: rem(15);
+  background: #fff;
+  box-shadow: 3px 4px 4px 0 rgba(51, 51, 51, 0.3);
+  @include mq("m") {
+    padding-inline: rem(44);
+  }
+}
+
+.p-voice__card-title {
+  font-size: rem(16);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  @include mq("m") {
+    padding-inline-start: rem(10);
+    font-size: rem(20);
+    line-height: normal;
+  }
+}
+
+.p-voice__card-name {
+  padding-inline-end: rem(5);
+  font-size: rem(16);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-align: right;
+  @include mq("m") {
+    margin-block-start: rem(3);
+    padding-inline-end: 0;
+    font-size: rem(20);
+  }
+}
+
+.p-voice__card__body {
+  margin-block-start: rem(15);
+  @include mq("m") {
+    margin-block-start: rem(30);
+  }
+}
+
+.p-voice__card-text {
+  line-height: 1.8;
+  background-color: #fff; /* 背景色 */
+  background-image: linear-gradient(90deg, transparent 0%, transparent 50%, #fff 50%, #fff 100%), /* 点線1の色 */ linear-gradient(180deg, #ccc 1px, transparent 1px); /* 点線2の色と太さ */
+  background-size: 4px 100%, /* 点線1のサイズ */ 100% 1.8em; /* 点線2のサイズ */
+  padding-bottom: 1px; /* 最終行の下にも罫線を引く */
+  @include mq("m") {
+    padding-inline-start: rem(10);
+    font-size: rem(20);
+    line-height: 1.5;
+    background-size: 4px 100%, /* 点線1のサイズ */ 100% 1.5em; /* 点線2のサイズ */
+  }
+}
+
+.p-voice__card-button {
+  margin-block-start: rem(18);
+  text-align: center;
+  a {
+    position: relative;
+    padding-block: rem(11);
+    padding-inline: rem(84);
+  }
+  @include mq("m") {
+    margin-block-start: rem(33);
+    a {
+      padding-block: rem(14);
+      padding-inline: rem(78);
+    }
+  }
+}
+
+.p-voice__swiper-pagination {
+  margin-block-start: rem(20);
+  display: flex;
+  justify-content: center;
+  column-gap: rem(20);
+  .swiper-pagination-bullet {
+    width: rem(10);
+    height: rem(10);
+    border-radius: 10px;
+    background: rgba(51, 51, 51, 0.3);
+  }
+  .swiper-pagination-bullet-active {
+    background: #333;
+  }
+  @include mq("m") {
+    display: none;
+  }
+}

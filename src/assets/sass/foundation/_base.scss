@@ -1,0 +1,77 @@
+@use "../global/index" as *;
+html {
+  @media screen and (max-width: #{px($pc-inner-sum) - 1px}) and (min-width: #{px($breakpoint)}) {
+    font-size: max(10px, calc(16 / #{$pc-inner-sum} * 100vw));
+  }
+  @media screen and (max-width: #{px($breakpoint) - 1px}) {
+    font-size: min(19.2px, calc(16 / #{$sp-camp} * 100vw));
+  }
+}
+
+body {
+  color: $gray;
+  font-size: rem(14);
+  font-family: $font-family;
+  font-weight: 400;
+  line-height: 1.5;
+  @include mq("m") {
+    // font-size: max(10px, rem(18));
+    font-size: rem(18);
+  }
+  &.is-drawer-open {
+    overflow: hidden;
+  }
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+  color: inherit;
+
+  @media (hover: hover) {
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}
+fieldset {
+  all: unset;
+  display: block;
+  width: 100%;
+}
+picture,
+img,
+a,
+span {
+  display: inline-block;
+}
+
+video,
+img,
+svg {
+  width: 100%;
+  height: 100%;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  background: none;
+  border: none;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@media (min-width: px($breakpoint)) {
+  //pcではtelかけられないように
+  a[href*="tel:"] {
+    pointer-events: none;
+    cursor: default;
+    text-decoration: none;
+  }
+}

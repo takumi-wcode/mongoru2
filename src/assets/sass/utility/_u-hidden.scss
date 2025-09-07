@@ -1,0 +1,19 @@
+@use "../global/index" as *;
+
+.u-hidden__pc {
+  @include mq("m") {
+    display: none;
+  }
+}
+.u-hidden__sp {
+  display: none;
+  @include mq("m") {
+    display: block;
+  }
+}
+.u-hidden__sp--inline {
+  display: none;
+  @include mq("m") {
+    display: inline-block;
+  }
+}

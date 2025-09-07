@@ -1,0 +1,8 @@
+@use "../global/index" as *;
+
+.u-text__small {
+  font-size: rem(13);
+  @include mq("m") {
+    font-size: rem(12);
+  }
+}

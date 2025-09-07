@@ -1,0 +1,33 @@
+@use "../global/index" as *;
+.p-drawer {
+  translate: 101%;
+  transition: translate 0.5s ease;
+  &.js-show {
+    translate: 0;
+  }
+  @include mq("m") {
+    display: none;
+  }
+}
+
+.p-drawer__inner {
+  width: 100%;
+  height: fit-content;
+  padding-block-start: rem(130);
+  padding-block-end: rem(40);
+}
+
+
+.p-drawer__list {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  row-gap: rem(20);
+}
+
+
+.p-drawer__link {
+  color: $white;
+  font-size: rem(18);
+  font-weight: 700;
+}

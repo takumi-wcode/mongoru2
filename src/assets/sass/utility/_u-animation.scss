@@ -1,0 +1,64 @@
+@use "../global/index" as *;
+.u-animated__colorBox {
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+  clip-path: inset(0 100% 0 0);
+
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: $blue;
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    pointer-events: none;
+  }
+
+  &.js-show {
+    animation: 1s forwards ease-in-out textView;
+    &::after {
+      animation: 1s forwards ease-in-out colorBox;
+    }
+  }
+}
+
+@keyframes textView {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes colorBox {
+  0%,
+  50% {
+    transform-origin: 0 50%;
+  }
+  60%,
+  100% {
+    transform-origin: 100% 50%;
+  }
+  60% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.u-animated-fadeIn {
+  opacity: 0;
+  translate: 0 20px;
+  transition: opacity 1s, translate 1s;
+  &.js-show {
+    opacity: 1;
+    translate: 0 0;
+  }
+}

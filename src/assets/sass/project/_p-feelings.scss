@@ -1,0 +1,43 @@
+@use "../global/index" as *;
+.p-feelings {
+  background: 28% 50% / cover no-repeat url("../../img/feelings.webp");
+  @include mq("m") {
+    background-position: center center;
+  }
+}
+
+
+.p-feelings__content {
+  margin-block-start: rem(30);
+  @include mq("m") {
+    margin-block-start: rem(60);
+  }
+}
+
+.p-feelings__body {
+  padding-block-start: rem(17);
+  padding-block-end: rem(15);
+  padding-inline-start: rem(20);
+  padding-inline-end: rem(20);
+  background: rgba(236, 236, 236, 0.7);
+  @include mq("m") {
+    max-width: rem(864);
+    margin-inline: auto;
+    padding-block-start: rem(25);
+    padding-block-end: rem(25);
+    padding-inline-start: rem(39);
+    padding-inline-end: rem(39);
+  }
+}
+
+.p-feelings__text {
+  span {
+    line-height: 1.7;
+  }
+  @include mq("m") {
+    line-height: 1.6;
+    span {
+      line-height: 1.8;
+    }
+  }
+}

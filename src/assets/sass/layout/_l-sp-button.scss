@@ -1,0 +1,8 @@
+@use "../global/index" as *;
+.l-sp-button {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  @include layer(bottom-fix-bottom);
+}

@@ -1,0 +1,176 @@
+@use "../global/index" as *;
+.p-faq {
+  background: $beige;
+}
+
+
+.p-faq__title {
+  column-gap: rem(15);
+  @include mq("m") {
+    column-gap: rem(18);
+  }
+}
+
+.p-faq__content {
+  margin-block-start: rem(29);
+  display: grid;
+  row-gap: rem(14);
+  @include mq("m") {
+    margin-block-start: rem(59);
+    row-gap: rem(18);
+  }
+}
+
+.p-faq__body {
+  &.is-opened {
+    .p-faq__q {
+      &::after {
+        rotate: -180deg;
+      }
+    }
+  }
+}
+
+.p-faq__q {
+  position: relative;
+  padding-block-start: rem(8);
+  padding-block-end: rem(9);
+  padding-inline-start: rem(10);
+  padding-inline-end: rem(30);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: rem(15);
+  border-radius: 5px 5px 0 0;
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  background: #fff;
+  &::after {
+    content: "";
+    position: absolute;
+    background: center/ contain no-repeat url("../../img/faq-arrow.webp");
+    width: rem(11);
+    height: rem(11);
+    top: 50%;
+    right: rem(10);
+    translate: 0 -50%;
+    rotate: 0;
+    transition: rotate 0.3s ease;
+  }
+  &::-webkit-details-marker {
+    display: none;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      cursor: pointer;
+    }
+  }
+  @include mq("m") {
+    padding-block-start: rem(12);
+    padding-block-end: rem(11);
+    padding-inline-start: rem(20);
+    column-gap: rem(50);
+    &::after {
+      width: rem(18);
+      height: rem(18);
+      right: rem(27);
+    }
+  }
+}
+
+.p-faq__q-icon {
+  padding-inline-end: rem(1);
+  padding-block-end: rem(2);
+  display: grid;
+  place-items: center;
+  font-family: $font-family-en;
+  line-height: normal;
+  color: $white;
+  width: rem(22);
+  height: rem(22);
+  background: $blue;
+  border-radius: 50%;
+  @include mq("m") {
+    width: rem(37);
+    height: rem(37);
+    font-size: rem(28);
+    line-height: 1;
+  }
+}
+
+.p-faq__q-text {
+  @include mq("m") {
+    font-size: rem(20);
+  }
+}
+
+.p-faq__a {
+  border-radius: 0 0 5px 5px;
+  border-right: 1px solid rgba(51, 51, 51, 0.5);
+  border-bottom: 1px solid rgba(51, 51, 51, 0.5);
+  border-left: 1px solid rgba(51, 51, 51, 0.5);
+  background: #fff;
+}
+.p-faq__a-body {
+  padding-block-start: rem(9);
+  padding-block-end: rem(8);
+  padding-inline-start: rem(10);
+  padding-inline-end: rem(17);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: rem(15);
+  @include mq("m") {
+    padding-block-start: rem(12);
+    padding-block-end: rem(11);
+    padding-inline-start: rem(20);
+    padding-inline-end: rem(97);
+    column-gap: rem(50);
+  }
+}
+
+.p-faq__a-icon {
+  padding-inline-end: rem(1);
+  padding-block-end: rem(2);
+  display: grid;
+  place-items: center;
+  font-family: $font-family-en;
+  line-height: 1;
+  color: $blue;
+  border: 1px solid $blue;
+  width: rem(22);
+  height: rem(22);
+  background: white;
+  border-radius: 50%;
+  @include mq("m") {
+    margin-block-start: rem(10);
+    width: rem(37);
+    height: rem(37);
+    font-size: rem(28);
+  }
+}
+
+.p-faq__a-text {
+  @include mq("m") {
+    font-size: rem(20);
+  }
+}
+
+.p-faq__button {
+  margin-block-start: rem(14);
+  text-align: center;
+  a {
+    padding-block-start: rem(16);
+    padding-block-end: rem(18);
+    padding-inline: rem(61);
+  }
+  @include mq("m") {
+    margin-block-start: rem(41);
+    a {
+      padding-block-start: rem(20);
+      padding-block-end: rem(18);
+      padding-inline: rem(74);
+      &::after {
+        right: rem(20);
+      }
+    }
+  }
+}

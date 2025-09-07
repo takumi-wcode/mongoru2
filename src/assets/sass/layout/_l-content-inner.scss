@@ -1,0 +1,8 @@
+@use "../global/index" as *;
+.l-content-inner {
+  max-width: 500px;
+  margin-inline: auto;
+  @include mq("m") {
+    max-width: 1000px;
+  }
+}

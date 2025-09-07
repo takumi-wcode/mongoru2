@@ -1,0 +1,23 @@
+{
+  "name": "mongoru",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "ejs": "^3.1.10",
+    "fs-extra": "^11.3.0",
+    "globby": "^14.1.0",
+    "sass": "^1.89.2",
+    "vite": "^7.0.4",
+    "vite-plugin-ejs": "^1.7.0"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "swiper": "^11.2.10"
+  }
+}

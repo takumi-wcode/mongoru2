@@ -1,0 +1,14 @@
+@use "../global/index" as *;
+
+.p-fv__swiper-img {
+  display: block;
+  img {
+    aspect-ratio: 390/580;
+    object-fit: cover;
+  }
+  @include mq("m") {
+    img {
+      aspect-ratio: 1440/700;
+    }
+  }
+}

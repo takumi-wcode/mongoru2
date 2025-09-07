@@ -1,0 +1,14 @@
+@use "../global/index" as *;
+.p-gallery {
+  margin-block-start: rem(0);
+}
+
+
+.p-gallery__swiper-slide {
+  img {
+    aspect-ratio: 360/250;
+    border: 5px solid $beige;
+    height: auto;
+    object-fit: cover;
+  }
+}

@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>モンゴル体験ツアー</title>
+    <meta name="description" content="モンゴルの大自然を体験するツアーです。" />
+    <meta name="robots" content="no-index" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <%- include('./assets/components/header.ejs') %> <%- include('./assets/components/drawer.ejs') %>
+    <a href="#contact" class="p-side-button l-side-button">ご予約<br />お問い合わせは<br />こちら</a>
+    <main>
+      <!-- fv -->
+      <div class="p-fv">
+        <div class="p-fv__inner">
+          <div class="swiper p-fv__swiper">
+            <div class="swiper-wrapper p-fv__swiper-wrapper">
+              <div class="swiper-slide p-fv__swiper-slide">
+                <picture class="p-fv__swiper-img">
+                  <source media="(min-width: 768px)" srcset="/assets/img/fv-img-1.webp" />
+                  <img src="/assets/img/fv-img-1-sp.webp" alt="オープンから20年伝統あるキャンプ場で最高のモンゴル旅を" width="780" height="1160" />
+                </picture>
+              </div>
+              <div class="swiper-slide p-fv__swiper-slide">
+                <picture class="p-fv__swiper-img">
+                  <source media="(min-width: 768px)" srcset="/assets/img/fv-img-2.webp" />
+                  <img src="/assets/img/fv-img-2-sp.webp" alt="大草原を眺めながら空の散歩モンゴルでここでしか出来ない体験を" width="780" height="1160" />
+                </picture>
+              </div>
+              <div class="swiper-slide p-fv__swiper-slide">
+                <picture class="p-fv__swiper-img">
+                  <source media="(min-width: 768px)" srcset="/assets/img/fv-img-3.webp" />
+                  <img src="/assets/img/fv-img-3-sp.webp" alt="360度大パノラマの草原で息を呑むほど美しい満天の星空を" width="780" height="1160" />
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 予約 -->
+      <div id="js-bottom-fixed" class="p-sp-button l-sp-button">
+        <div class="p-sp-button__inner">
+          <a href="#contact" class="p-sp__link">ご予約・お問い合わせはこちら</a>
+        </div>
+      </div>
+      <!-- 魅力 -->
+      <section class="p-attraction l-section">
+        <div class="p-attraction__inner l-inner">
+          <hgroup class="c-title p-attraction__title">
+            <h2 class="c-title__main p-attraction__title-main u-animated__colorBox">モンゴルバルーンキャンプ<span class="c-title__deco p-attraction__title-deco">ここがすごい！</span></h2>
+            <p class="c-title__sub p-attraction__title-sub u-animated-fadeIn"><span class="c-title__num">3</span>つの魅力</p>
+          </hgroup>
+          <div class="p-attraction__cards">
+            <div class="p-attraction__card gsap-animated-clipView">
+              <div class="p-attraction__card-imgs">
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-1.webp" alt="空を飛ぶ気球の写真" loading="lazy" decoding="async" width="900" height="560" /></div>
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-2.webp" alt="空を飛ぶ気球の写真" loading="lazy" decoding="async" width="440" height="300" /></div>
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-3.webp" alt="空を飛ぶ気球の写真" loading="lazy" decoding="async" width="440" height="300" /></div>
+              </div>
+              <div class="p-attraction__card-body">
+                <hgroup class="p-attraction__card-title">
+                  <p class="p-attraction__card-title-num">01</p>
+                  <h3 class="p-attraction__card-title-main">モンゴルで唯一！<br />気球に乗れるキャンプ場</h3>
+                </hgroup>
+                <p class="p-attraction__card-text">モンゴル気球連盟に加入し、政府からフライト許可を得てお客様を載せてフリーフライトしているのはモンゴルバルーンキャンプだけです。モンゴルで気球を上げ続けて20年の伝統があります。日本人の一流パイロットが操縦し、日本の保険にも加入しています。気球に乗り自然のままに蛇行するトーラ川や動物達、どこまでも続く大草原を上空1,000フィートからお楽しみください。</p>
+                <div class="p-attraction__card-button"><a class="c-button" href="#">気球特設ページはこちら</a></div>
+              </div>
+            </div>
+            <div class="p-attraction__card gsap-animated-clipView-rev">
+              <div class="p-attraction__card-imgs">
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-4.webp" alt="参加者の集合写真" loading="lazy" decoding="async" width="900" height="560" /></div>
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-5.webp" alt="動物を散歩する参加者" loading="lazy" decoding="async" width="440" height="300" /></div>
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-6.webp" alt="草原で遊ぶ参加者" loading="lazy" decoding="async" width="440" height="300" /></div>
+              </div>
+              <div class="p-attraction__card-body">
+                <hgroup class="p-attraction__card-title">
+                  <p class="p-attraction__card-title-num">02</p>
+                  <h3 class="p-attraction__card-title-main">日本人が運営しているから<br />安心して旅を楽しめる</h3>
+                </hgroup>
+                <p class="p-attraction__card-text">遊牧民と結婚した友子さんがキャンプ場長を務めています。言語も文化も違うモンゴルの地で安全に、そして快適にお客様に過ごしていただけるよう、スタッフ一同心を込めてサポートいたします。旅に関する心配事やご要望がありましたら、いつでもご相談ください。友子さんはモンゴル文化や遊牧民の生活をブログで紹介しています。読んだらモンゴル通になれること間違いなしです！</p>
+                <div class="p-attraction__card-button"><a class="c-button" href="#">ぼるふ〜草原記を読む</a></div>
+              </div>
+            </div>
+            <div class="p-attraction__card gsap-animated-clipView">
+              <div class="p-attraction__card-imgs">
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-7.webp" alt="馬の写真" loading="lazy" decoding="async" width="900" height="560" /></div>
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-8.webp" alt="空を飛ぶ気球の写真" loading="lazy" decoding="async" width="440" height="300" /></div>
+                <div class="p-attraction__card-img"><img src="/assets/img/card-img-9.webp" alt="川でカヌーに乗る参加者" loading="lazy" decoding="async" width="440" height="300" /></div>
+              </div>
+              <div class="p-attraction__card-body">
+                <hgroup class="p-attraction__card-title">
+                  <p class="p-attraction__card-title-num">03</p>
+                  <h3 class="p-attraction__card-title-main">雄大な自然の中で出来る<br />多彩なアクティビティ</h3>
+                </hgroup>
+                <p class="p-attraction__card-text">ウランバートルから南西へ200km。都市から離れた大自然のど真ん中にあるので、美しい大草原や山々を一望できます。夜は周囲に光が全くないので、満天の星空と天の川を見ることができます。そんな大自然の中で、熱気球フライトは勿論、乗馬や川下り、フィッシングなど他では真似のできない多彩なオプショナルツアーをご用意しております。</p>
+                <div class="p-attraction__card-button"><a class="c-button" href="#">アクティビティ詳細はこちら</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ツアー -->
+      <section class="p-recommend l-section">
+        <div class="p-recommend__inner l-inner">
+          <div class="p-recommend__content l-content-inner">
+            <h2 class="c-title p-recommend__title u-animated-fadeIn">
+              <span class="c-title__main p-recommend__title-main">モンゴル唯一の気球ツアー<span class="c-title__deco p-recommend__title-deco">おすすめNO.1！</span></span>
+            </h2>
+            <p class="p-recommend__info gsap-split">モンゴルバルーンキャンプと言えば<br class="u-hidden__pc" /><span class="u-hidden__sp--inline">、</span>なんと言っても気球！<br />果てなく続く大草原、壮大なトーラ川を眺めながら<br class="u-hidden__pc" />「空の散歩」をぜひお楽しみください。</p>
+            <div class="c-card p-recommend__card gsap-animated-clipView">
+              <picture class="c-card__img">
+                <source media="(min-width: 768px)" srcset="/assets/img/tour-card-img-1.webp" />
+                <img src="/assets/img/tour-card-img-1-sp.webp" alt="気球の写真" loading="lazy" decoding="async" width="660" height="440" />
+              </picture>
+              <h3 class="c-card__title">モンゴルの大草原を吹き抜ける風になる<br class="u-hidden__sp" />熱気球・乗馬ツアー　4<span>〜</span>6日間</h3>
+              <p class="c-card__price">104,000円〜</p>
+              <p class="c-card__text">日の出（夕日）とともにフライトする熱気球から見る最高の景色はきっと一生忘れられない思い出となるでしょう。ウンドゥルシレットの大草原で乗馬も楽しむことができ、4〜6日間でモンゴルを精一杯楽しんでいただけるプランです。</p>
+            </div>
+            <h3 class="p-recommend__sub-title u-animated-fadeIn">4日間ツアー例</h3>
+            <div class="p-recommend__lists gsap-scale-trigger">
+              <div class="p-recommend__heading">
+                <p class="p-recommend__heading-day">日付</p>
+                <p class="p-recommend__heading-schedule">スケジュール</p>
+                <p class="p-recommend__heading-food">食事</p>
+                <p class="p-recommend__heading-stay">宿泊地</p>
+              </div>
+              <!-- 1日目 -->
+              <div class="p-recommend__list">
+                <p class="p-recommend__list-day">1日目</p>
+                <div class="p-recommend__list-body">
+                  <div class="p-recommend__list-schedule">
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-plane-1.webp" alt="飛行機のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">14:40 成田空港よりモンゴル航空にて<br class="u-hidden__pc" />ウランバートルへ</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-plane-2.webp" alt="飛行機のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">19:10 チンギスハン国際空港着<br class="u-hidden__pc" /><span class="u-hidden__sp--inline">&emsp;</span>日本語ガイドがお出迎え</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-airport.webp" alt="ホテルのイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">空港より約40分のモンゴルの緑に囲まれた<br class="u-hidden__pc" />モンゴリカホテル&リゾートへ</p>
+                    </div>
+                  </div>
+                  <div class="p-recommend__list-food">
+                    <p class="p-recommend__list-label">食事</p>
+                    <p class="p-recommend__list-food-text">朝 × 昼 × 夜 ○</p>
+                  </div>
+                  <div class="p-recommend__list-stay">
+                    <p class="p-recommend__list-label">宿泊地</p>
+                    <div class="p-recommend__list-stay-item">
+                      <div class="p-recommend__list-stay-icon"><img src="/assets/img/icon-hotel.png" alt="ホテルのイラスト" width="66" height="66" loading="lazy" /></div>
+                      <p class="p-recommend__list-stay-text">モンゴリカホテル&リゾート</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- 2日目 -->
+              <div class="p-recommend__list">
+                <p class="p-recommend__list-day">2日目</p>
+                <div class="p-recommend__list-body">
+                  <div class="p-recommend__list-schedule">
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-car.webp" alt="自動車のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">朝食後、車でモンゴルバルーンキャンプ場へ<br class="u-hidden__pc" /><span class="u-text__small">（200km約4時間）</span></p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-horse.webp" alt="馬のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">午後：遊牧民インストラクターより乗馬<br class="u-hidden__pc" />レッスン、乗馬で大草原・遊牧民ゲル訪問</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-balloon.webp" alt="熱気球のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">熱気球フライト<br /><span class="u-text__small u-display__block">※日本人ベテランパイロットが夕方か翌朝の風の穏やかな時間帯を選び、安全にフライトします。</span></p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-star.webp" alt="星のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">夜：満天の星をお楽しみください<br class="u-hidden__pc" /><span class="u-text__small">（銀マットと温かいお飲物をご用意いたします）</span></p>
+                    </div>
+                  </div>
+                  <div class="p-recommend__list-food">
+                    <p class="p-recommend__list-label">食事</p>
+                    <p class="p-recommend__list-food-text">朝 ○ 昼 ○ 夜 ○</p>
+                  </div>
+                  <div class="p-recommend__list-stay">
+                    <p class="p-recommend__list-label">宿泊地</p>
+                    <div class="p-recommend__list-stay-item">
+                      <div class="p-recommend__list-stay-icon"><img src="/assets/img/icon-tent.webp" alt="テントのイラスト" width="66" height="64" loading="lazy" /></div>
+                      <p class="p-recommend__list-stay-text">モンゴルバルーンキャンプ</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- 3日目 -->
+              <div class="p-recommend__list">
+                <p class="p-recommend__list-day">3日目</p>
+                <div class="p-recommend__list-body">
+                  <div class="p-recommend__list-schedule">
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-horse.webp" alt="馬のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">朝：乗馬トレッキング</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-car.webp" alt="車のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">昼食後、車でウランバートルへ（約4時間）</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-bag.webp" alt="鞄のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text u-lineheight__170">午後：日本語ガイドとウランバートル市内観光<br class="u-hidden__sp" />スフバートル広場やノミンデパートでショッピング<br /><span class="u-text__small u-display__block">※モンゴリカホテル&リゾートの近くにある小川で散歩や近くの山で山登りなどもできます。</span></p>
+                    </div>
+                  </div>
+                  <div class="p-recommend__list-food">
+                    <p class="p-recommend__list-label">食事</p>
+                    <p class="p-recommend__list-food-text">朝 ○ 昼 ○ 夜 ○</p>
+                  </div>
+                  <div class="p-recommend__list-stay">
+                    <p class="p-recommend__list-label">宿泊地</p>
+                    <div class="p-recommend__list-stay-item">
+                      <div class="p-recommend__list-stay-icon"><img src="/assets/img/icon-hotel.png" alt="ホテルのイラスト" width="66" height="66" loading="lazy" /></div>
+                      <p class="p-recommend__list-stay-text">モンゴリカホテル&リゾート</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- 4日目 -->
+              <div class="p-recommend__list">
+                <p class="p-recommend__list-day">4日目</p>
+                <div class="p-recommend__list-body">
+                  <div class="p-recommend__list-schedule">
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-car.webp" alt="自動車のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">ホテルから空港へ送迎</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-plane-1.webp" alt="飛行機のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">07:55 チンギスハン国際空港よりモンゴル<br class="u-hidden__pc" />航空にて成田空港へ</p>
+                    </div>
+                    <div class="p-recommend__list-schedule-item">
+                      <div class="p-recommend__list-schedule-icon"><img src="/assets/img/icon-plane-2.webp" alt="飛行機のイラスト" width="52" height="52" loading="lazy" /></div>
+                      <p class="p-recommend__list-schedule-text">13:40 成田空港着</p>
+                    </div>
+                  </div>
+                  <div class="p-recommend__list-food">
+                    <p class="p-recommend__list-label">食事</p>
+                    <p class="p-recommend__list-food-text">朝 ○ 昼 <img src="/assets/img/plane-takeoff-fill.webp" alt="飛行機のイラスト" width="32" height="32" /> 夜 ×</p>
+                  </div>
+                  <div class="p-recommend__list-stay">
+                    <p class="p-recommend__list-label">宿泊地</p>
+                    <div class="p-recommend__list-stay-item">
+                      <p class="p-recommend__list-stay-text p-recommend__list-stay-text--bar"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- tour -->
+      <section id="tour" class="p-tour l-section">
+        <div class="p-tour__inner l-inner">
+          <div class="p-recommend__content l-content-inner">
+            <h2 class="c-title p-tour__top-title u-animated-fadeIn">
+              <span class="c-title__main p-tour__title-main">とっておきの遊牧民体験ツアー<span class="c-title__deco p-tour__top-title-deco">ホームページ限定</span></span>
+            </h2>
+            <div class="p-tour__question gsap-scale-trigger">
+              <div class="p-tour__question-img"><img src="/assets/img/tour-img-1.webp" alt="疑問を浮かべる女性のイラスト" width="168" height="236" loading="lazy" decoding="async" /></div>
+              <p class="p-tour__question-text p-tour__question-text--1 gsap-scale">モンゴル遊牧民は<br />野菜を食べないって<br />本当？</p>
+              <p class="p-tour__question-text p-tour__question-text--2 gsap-scale">ゲル生活は<br />快適？</p>
+              <p class="p-tour__question-text p-tour__question-text--3 gsap-scale">馬と羊を<br />どうやって<br />放牧してるの？</p>
+            </div>
+
+            <p class="p-tour__info gsap-split">モンゴル遊牧民の暮らしが気になる<br class="u-hidden__pc" />そんなあなたにおすすめなのがこちらのツアー！<br />あなたも遊牧民の一員となってみませんか？</p>
+            <div id="tour-1" class="c-card p-tour__top-card gsap-animated-clipView">
+              <div class="c-card__img">
+                <img src="/assets/img/tour-card-img_1.webp" alt="モンゴルの草原" width="660" height="440" loading="lazy" decoding="async" />
+              </div>
+              <h3 class="c-card__title">友子さん主催！本当の遊牧民の暮らしを知れる<br class="u-hidden__sp" />モンゴル遊牧民体験ツアー</h3>
+              <p class="c-card__price">81,000円〜</p>
+              <p class="c-card__text">羊の放牧、馬探し、水汲み、お引越しなど遊牧民の仕事を快適な設備のあるツーリストキャンプにて体験していただけます。馬に乗りたい場合は放牧されている馬を捕まえにいくところから一緒にやります。<br /><span class="c-card__text--small u-color__red">こちらのツアーは事前予約必須となります！</span></p>
+            </div>
+            <hgroup class="p-tour__bottom-title u-animated-fadeIn">
+              <p class="p-tour__bottom-title-sub">
+                <span>大地から</span>
+                <span>空から</span>
+                <span>川から</span>
+              </p>
+              <h2 class="p-tour__bottom-title-main">モンゴルを遊び尽くせる<br />多彩なツアープラン</h2>
+            </hgroup>
+            <div class="p-tour__cards p-tour__card__swiper-container">
+              <div class="swiper p-tour__card__swiper">
+                <div class="swiper-wrapper p-tour__card__swiper-wrapper">
+                  <div class="swiper-slide p-tour__card__swiper-slide">
+                    <div id="tour-2" class="c-card p-tour__bottom-card p-tour__bottom-card--1 gsap-animated-clipView">
+                      <div class="c-card__img">
+                        <img src="/assets/img/tour-card-img_2.webp" alt="馬を引く男性" decoding="async" width="660" height="440" loading="lazy" />
+                      </div>
+                      <h3 class="c-card__title">モンゴル4〜6日間　<br class="u-hidden__pc" />大草原で乗馬・遊牧民訪問</h3>
+                      <p class="c-card__price">81,000円〜</p>
+                      <p class="c-card__text">4日間〜6日間でモンゴルを精一杯楽しんでいただけるプランです。ウンドゥルシレットの大草原で乗馬が楽しめます。遊牧民宅訪問をして遊牧民と仲良くなりましょう！</p>
+                    </div>
+                  </div>
+                  <div class="swiper-slide p-tour__card__swiper-slide">
+                    <div id="tour-3" class="c-card p-tour__bottom-card p-tour__bottom-card--2 gsap-animated-clipView">
+                      <div class="c-card__img">
+                        <img src="/assets/img/tour-card-img_3.webp" alt="馬に乗る少年" decoding="async" width="660" height="440" loading="lazy" />
+                      </div>
+                      <h3 class="c-card__title">モンゴル4〜6日間　<br class="u-hidden__pc" />大草原で乗馬・川下り</h3>
+                      <p class="c-card__price">81,000円〜</p>
+                      <p class="c-card__text">乗馬とボートで川下りが楽しめるプランです。オプションで熱気球もできますので、モンゴルの大自然を満喫できること間違いなし！たくさんアクティビティしたい方におすすめです。</p>
+                    </div>
+                  </div>
+                  <div class="swiper-slide p-tour__card__swiper-slide">
+                    <div id="tour-4" class="c-card p-tour__bottom-card p-tour__bottom-card--3 gsap-animated-clipView">
+                      <div class="c-card__img">
+                        <img src="/assets/img/tour-card-img_4.webp" alt="世界遺産のエルデニゾー寺院" decoding="async" width="660" height="440" loading="lazy" />
+                      </div>
+                      <h3 class="c-card__title">モンゴル5〜6日間 <br />大草原で乗馬・熱気球とカラコルム観光</h3>
+                      <p class="c-card__price">106,000円〜</p>
+                      <p class="c-card__text">モンゴルの昔の首都だったカラコルムを観光して、世界遺産のエルデニゾー寺院や、カラコルム博物館を見学。モンゴルの歴史を学べます。その後、ウンドゥルシレットへ移動して、乗馬と熱気球です。モンゴルをたくさん楽しみたい人におすすめです。</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination p-tour__card__swiper-pagination"></div>
+            </div>
+            <div class="p-tour__bottom-text u-animated-fadeIn">＼皆様のお越しをお待ちしています／</div>
+            <div class="p-tour__description gsap-scale-trigger">
+              <div class="p-tour__description-deco-l"></div>
+              <p class="p-tour__description-text">ご要望に合わせ、延泊やアクティビティの追加等カスタマイズ可能です！<br />モンゴルバルーンキャンプはお客様の「やりたい」ことを<br class="u-hidden__sp" />お手伝いできるように心を込めてサポートいたします。</p>
+              <div class="p-tour__description-deco-r"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- camp -->
+      <section id="camp" class="p-camp">
+        <div class="p-camp__bg">
+          <h2 class="c-title--deco-2 p-camp__title u-animated-fadeIn">ツーリストキャンプについて</h2>
+          <div class="p-camp__label p-camp__label--1">レストラン</div>
+          <div class="p-camp__label p-camp__label--2">宿泊ゲル</div>
+          <div class="p-camp__label p-camp__label--3">トイレ・シャワー室</div>
+        </div>
+        <div class="p-camp__inner l-inner">
+          <div class="p-camp__content l-content-inner">
+            <div class="p-camp__cards gsap-scale-trigger">
+              <div class="p-camp__card gsap-scale">
+                <div class="p-camp__card-img">
+                  <img src="/assets/img/camp-card-1.webp" alt="レストランの様子" width="540" height="320" loading="lazy" decoding="async" />
+                  <div class="p-camp__card-body">
+                    <h3 class="p-camp__card-title">レストラン</h3>
+                    <p class="p-camp__card-text">眺めが良く、お客様同士の交流の場にもなるレストラン。モンゴル全国優秀調理師コンクールで銀賞を受賞したチョイジャブ　ガントールさんが作る料理はどれも絶品です！<br class="u-hidden__sp" />ビールなどアルコールのご提供も可能です。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="p-camp__card gsap-scale">
+                <div class="p-camp__card-img">
+                  <img src="/assets/img/camp-card-2.webp" alt="宿泊ゲル" width="540" height="320" loading="lazy" decoding="async" />
+                  <div class="p-camp__card-body">
+                    <h3 class="p-camp__card-title">宿泊ゲル</h3>
+                    <p class="p-camp__card-text">
+                      ゲルに宿泊するだけのプランもあります。 <br />３、４名様１ゲル<span class="u-hidden__pc">&emsp;</span><span class="u-hidden__sp--inline">&ensp;</span><span class="u-font__bold">１泊３食付き60ドル</span><span class="u-hidden__sp--inline">&nbsp;&nbsp;</span>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<span class="p-camp__card-text--small">（１名様あたりの金額） </span><br />ゲルを１人または２人で利用する場合<br
+                        class="u-hidden__pc"
+                      />1泊につき20〜40ドル追加料金がかかります。<br /><span class="p-camp__card-text--small">※ゲル数に余裕にある場合は不要です。</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="p-camp__card gsap-scale">
+                <div class="p-camp__card-img">
+                  <img src="/assets/img/camp-card-3.webp" alt="水洗トイレ・温水シャワー" width="540" height="320" loading="lazy" decoding="async" />
+                  <div class="p-camp__card-body">
+                    <h3 class="p-camp__card-title">水洗トイレ・温水シャワー完備</h3>
+                    <p class="p-camp__card-text">シャワー室には石鹸しかございませんので、それ以外についてはご持参願います。タオルはバスタオル、フェイスタオルをゲルにご準備しておりますのでご利用ください。滞在中のタオル交換は基本的にいたしておりません。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- voice -->
+      <section class="p-voice l-section l-section-sp--40">
+        <div class="p-voice__inner l-inner">
+          <h2 class="c-title--deco-2 p-voice__title u-animated-fadeIn">お客様の声</h2>
+          <div class="p-voice__content l-content-inner">
+            <div class="p-voice__swiper-container">
+              <div class="swiper p-voice__swiper">
+                <div class="swiper-wrapper p-voice__swiper-wrapper">
+                  <div class="swiper-slide p-voice__swiper-slide">
+                    <div class="p-voice__card">
+                      <h3 class="p-voice__card-title">家畜たちの真ん中に</h3>
+                      <p class="p-voice__card-name">鈴木様</p>
+                      <div class="p-voice__card__body">
+                        <p class="p-voice__card-text">
+                          街を離れ大自然そして家畜たちの中へそんな旅が数時間で叶うのがウンドゥルシレットリバーサイドキャンプだ。宿泊ゲル目の前には驚くほど流れがないトーラ川。そう！ここは大平原、陸に高低差がないのだ。泊まれば毎朝水を飲みにくるたくさんの家畜。羊や山羊はベーベーメーメー言いながら群れから離れまいと歩き、時に走る。ここは野生の王国ならぬ家畜の王国だ。夏なら馬の群れがいくつも川に浸かり涼んでいる。ボートに乗れば、珍しいもの（人が乗った船）と私たちを凝視する群れなす馬たちと・・・
+                        </p>
+                        <div class="p-voice__card-button">
+                          <a href="#" class="c-button c-button--2">続きを読む</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide p-voice__swiper-slide">
+                    <div class="p-voice__card">
+                      <h3 class="p-voice__card-title">心を洗いに行く場所。</h3>
+                      <p class="p-voice__card-name">長田様</p>
+                      <div class="p-voice__card__body">
+                        <p class="p-voice__card-text">かれこれ10年以上はお世話になっています。遊牧民の方が用意してくださった馬で、初心者ながら乗馬を楽しんでみたり、時にはおうちにご招待いただくこともあります。<br />遮るもののない雄大な空を「つながれていない」気球に乗ってお散歩したり（地上の気球運搬用トラックとのカーチェイスもなかなかオツなものです）。蛇行するトーラ川で川遊びや釣りを楽しむこともあれば上流までボートを運んで川下りをすることも。夜にはまさに「降るような」星空を楽しめます。</p>
+                        <div class="p-voice__card-button">
+                          <a href="#" class="c-button c-button--2">続きを読む</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination p-voice__swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- gallery -->
+      <div id="gallery" class="p-gallery">
+        <div class="swiper p-gallery__swiper">
+          <div class="swiper-wrapper p-gallery__swiper-wrapper">
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-1.webp" alt="気球の写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-2.webp" alt="草原の写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-3.webp" alt="川の写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-4.webp" alt="馬の写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-5.webp" alt="気球の写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-6.webp" alt="テントの写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-7.webp" alt="ひつじの写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="swiper-slide p-gallery__swiper-slide">
+              <img src="./assets/img/gallery-img-8.webp" alt="気球の写真" width="720" height="500" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- FAQ -->
+      <section id="faq" class="p-faq l-section l-section-sp--40">
+        <div class="p-faq__inner l-inner">
+          <h2 class="c-title--deco-2 p-faq__title u-animated-fadeIn">よくある質問</h2>
+          <div class="p-faq__content l-content-inner">
+            <details class="js-details p-faq__body">
+              <summary class="js-summary p-faq__q">
+                <span class="p-faq__q-icon">Q</span>
+                <span class="p-faq__q-text">ツアー代金に飛行機代は含まれますか？</span>
+              </summary>
+              <div class="js-content p-faq__a">
+                <div class="p-faq__a-body">
+                  <span class="p-faq__a-icon">A</span>
+                  <p class="p-faq__a-text">含まれません。お手数ですが、ご自身で航空券の手配をお願いします。ご希望であればチケット手配会社のご紹介も可能です。</p>
+                </div>
+              </div>
+            </details>
+            <details class="js-details p-faq__body">
+              <summary class="js-summary p-faq__q">
+                <span class="p-faq__q-icon">Q</span>
+                <span class="p-faq__q-text">現地で日本語は通じますか？</span>
+              </summary>
+              <div class="js-content p-faq__a">
+                <div class="p-faq__a-body">
+                  <span class="p-faq__a-icon">A</span>
+                  <p class="p-faq__a-text">モンゴリカホテルは日本語スタッフ、キャンプ場は日本人スタッフと日本語スタッフが常駐しています。その他の送迎時のドライバーはモンゴル語しか話せませんが、送付資料の中にモンゴル語でコミュニケーションするための資料がありますので、そちらでコミュニケーションはしていただけます。</p>
+                </div>
+              </div>
+            </details>
+            <details class="js-details p-faq__body">
+              <summary class="js-summary p-faq__q">
+                <span class="p-faq__q-icon">Q</span>
+                <span class="p-faq__q-text">モンゴル旅行の服装は？</span>
+              </summary>
+              <div class="js-content p-faq__a">
+                <div class="p-faq__a-body">
+                  <span class="p-faq__a-icon">A</span>
+                  <p class="p-faq__a-text">基本的に朝晩が寒く、日中が暑いです。ですので、フリースなどの上着を必ずお持ちください。日中も日差しがきついので、半袖よりも薄手の長袖を羽織っているほうがいいでしょう。また、帽子・サングラスもお持ちになってください。<br />乗馬は必ずズボン着用です。靴もサンダルでは乗る事ができませんので、ご注意ください。シャワーを浴びるなどのキャンプ場内の移動やゲル内でくつろぐ用にサンダルをお持ちになると便利です。</p>
+                </div>
+              </div>
+            </details>
+            <details class="js-details p-faq__body">
+              <summary class="js-summary p-faq__q">
+                <span class="p-faq__q-icon">Q</span>
+                <span class="p-faq__q-text">現地での支払いは？</span>
+              </summary>
+              <div class="js-content p-faq__a">
+                <div class="p-faq__a-body">
+                  <span class="p-faq__a-icon">A</span>
+                  <p class="p-faq__a-text">現地でのアルコール注文やアクティビティの追加は、アメリカドルもしくは日本円でお支払いいただけます。<br />アメリカドルは旧ドル札はレートが悪いため使用できませんのでご注意ください。</p>
+                </div>
+              </div>
+            </details>
+            <div class="p-faq__button">
+              <a href="#" class="c-button">よくある質問一覧を見る</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- feelings -->
+      <section class="p-feelings l-section l-section-sp--40">
+        <div class="p-feelings_inner l-inner">
+          <h2 class="c-title--deco-2 p-feelings__title u-animated-fadeIn">私たちの思い</h2>
+          <div class="l-content-inner p-feelings__content">
+            <div class="p-feelings__body gsap-scale-trigger">
+              <p class="p-feelings__text">
+                モンゴルにキャンプ場を作ろうと思ったのは、モンゴルの手つかずの大自然（草原）もそうですが、モンゴル人の素朴で純粋な人柄に惚れ込んだからです。今では考えられませんが1994年熱気球でスフバートル広場から飛び立ち1kmほど離れた市内に着陸したところ、多くのモンゴル人が集まってきました。以前、他のアジアの国で気球が着陸した時も多くの人が集まって気球を取り囲み、中には気球の備品を持って帰ろうとする人もいました。私はつい身構えてしまったのですが、モンゴル人は私に着陸の際に落とした備品を拾って渡してくれたのです。モンゴル人の優しさ崇高さに触れ、それ以来わたしはモンゴルに陶酔し、多くの日本人にモンゴルに来て頂きたいと思うようになりました。そしてウンドゥルシレットにキャンプ場を設営しました。<br />
+                <span class="u-font__bold">モンゴルバルーンキャンプ</span><br />
+                ウランバートルから南西へ180km、カラコルムとの中間に位置し、大草原をゆったり流れるトーラ川のほとりにあります。作家、椎名誠さんの監督映画「白い馬」の撮影地にキャンプ場を作りました。その美しさからクボタのＣＦ撮影地になったこともあります。キャンプ場はウンドゥルシレット村から特別の許可を得ており、他のキャンプ場や施設は一切ありません。ですから夜は正に360度、満天の星に包まれます。日本人には星が多すぎて星座も判らないほどです。貴方も大草原の中に身を置き、モンゴルでゆったりとした時間を過ごしてみませんか？価値観が変わってしまうかもしれませんよ・・・
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- contact -->
+      <section id="contact" class="p-contact l-section l-section-sp--40">
+        <div class="p-contact__inner l-inner">
+          <h2 class="c-title--deco-2 p-contact__title u-animated-fadeIn">お問い合わせ</h2>
+          <div class="l-content-inner p-contact__content">
+            <form class="p-contact__form">
+              <!-- お名前 -->
+              <div class="p-contact__form-field">
+                <div class="p-contact__form-head">
+                  <label for="your-name" class="p-contact__form-label">お名前</label>
+                  <span class="p-contact__form-tag">必須</span>
+                </div>
+                <input name="your-name" id="your-name" type="text" class="p-contact__form-text" placeholder="フルネームでご入力ください" required />
+              </div>
+              <!-- メールアドレス -->
+              <div class="p-contact__form-field">
+                <div class="p-contact__form-head">
+                  <label for="your-email" class="p-contact__form-label">メールアドレス</label>
+                  <span class="p-contact__form-tag">必須</span>
+                </div>
+                <input name="your-name" id="your-email" type="email" class="p-contact__form-text" placeholder="mail@example.com" required />
+              </div>
+              <!-- 電話番号 -->
+              <div class="p-contact__form-field">
+                <div class="p-contact__form-head">
+                  <label for="your-tel" class="p-contact__form-label">電話番号</label>
+                </div>
+                <input name="your-name" id="your-tel" type="tel" class="p-contact__form-text" />
+              </div>
+              <!-- お問い合わせ内容 -->
+              <div class="p-contact__form-field">
+                <fieldset class="p-contact__form-fieldset">
+                  <legend class="p-contact__form-label">お問い合わせ内容</legend>
+                  <div class="p-contact__form-checkboxs">
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="contact_type[]" id="reserve" value="reserve" />
+                      <label class="p-contact__form-checkbox-label" for="reserve">予約したい</label>
+                    </div>
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="contact_type[]" id="question" value="question" />
+                      <label class="p-contact__form-checkbox-label" for="question">質問したい</label>
+                    </div>
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="contact_type[]" id="other" value="other" />
+                      <label class="p-contact__form-checkbox-label" for="other">その他</label>
+                    </div>
+                  </div>
+                </fieldset>
+              </div>
+              <!-- モンゴルでやってみたいこと -->
+              <div class="p-contact__form-field">
+                <fieldset class="p-contact__form-fieldset">
+                  <legend class="p-contact__form-label">モンゴルでやってみたいこと <span class="p-contact__form-label-info">（複数選択可）</span></legend>
+                  <div class="p-contact__form-checkboxs p-contact__form-checkboxs--2">
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="activity_type[]" id="ballooning" value="ballooning" />
+                      <label class="p-contact__form-checkbox-label" for="ballooning">気球</label>
+                    </div>
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="activity_type[]" id="horse_riding" value="horse_riding" />
+                      <label class="p-contact__form-checkbox-label" for="horse_riding">乗馬</label>
+                    </div>
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="activity_type[]" id="rafting" value="rafting" />
+                      <label class="p-contact__form-checkbox-label" for="rafting">川下り</label>
+                    </div>
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="activity_type[]" id="ruins_tour" value="ruins_tour" />
+                      <label class="p-contact__form-checkbox-label" for="ruins_tour">遺跡観光</label>
+                    </div>
+                    <div class="p-contact__form-checkbox">
+                      <input class="p-contact__form-checkbox-input" type="checkbox" name="activity_type[]" id="nomadic_experience" value="nomadic_experience" />
+                      <label class="p-contact__form-checkbox-label" for="nomadic_experience">遊牧民体験・家訪問</label>
+                    </div>
+                  </div>
+                </fieldset>
+              </div>
+              <!-- メッセージ本文 -->
+              <div class="p-contact__form-field">
+                <div class="p-contact__form-head">
+                  <label for="your-message" class="p-contact__form-label">メッセージ本文</label>
+                </div>
+                <textarea class="p-contact__form-textarea" name="your-message" id="your-message"></textarea>
+              </div>
+              <button class="p-contact__form-submit" type="submit" value="送信する">送信する</button>
+            </form>
+            <div class="p-contact__buttons">
+              <a href="tel:000000000" class="p-contact__button p-contact__button--tel">
+                <p class="p-contact__button-info">お電話でのお問い合わせ</p>
+                <p class="p-contact__button-text-main">050-XXXX-XXXX</p>
+                <p class="p-contact__button-text-sub">（担当：長野）</p>
+              </a>
+              <a href="mailto:info@example.com" class="p-contact__button p-contact__button--email">
+                <p class="p-contact__button-info">メールでのお問い合わせ</p>
+                <p class="p-contact__button-text-main">info@example.com</p>
+              </a>
+            </div>
+            <p class="p-contact__form-bottom-text">お客様の個人情報を守るため、信頼できるサイトの証として、当サイトは全てのページにSSL暗号化通信を導入しています。送信の内容が第三者に盗み見られる心配はございません。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <%- include('./assets/components/footer.ejs') %>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,353 @@
+@use "../global/index" as *;
+.p-recommend {
+  background: url("../../img/recommend-bg.webp") no-repeat center top/ cover;
+}
+
+
+.p-recommend__title {
+  text-align: center;
+}
+
+
+.p-recommend__title-deco {
+  top: rem(-38);
+  left: rem(-40);
+  &::after {
+    width: rem(123);
+    height: rem(31.051);
+    bottom: rem(-20);
+  }
+  @include mq("m") {
+    top: rem(-58);
+    left: rem(-80);
+    &::after {
+      width: rem(176);
+      height: rem(46.076);
+      bottom: rem(-22);
+    }
+  }
+}
+
+.p-recommend__info {
+  margin-block-start: rem(30);
+  text-align: center;
+  font-size: rem(14);
+  @include mq("m") {
+    margin-block-start: rem(50);
+    font-size: rem(20);
+  }
+}
+
+.p-recommend__card {
+  margin-block-start: rem(19);
+  @include mq("m") {
+    margin-block-start: rem(28);
+  }
+}
+
+.p-recommend__sub-title {
+  margin-block-start: rem(39);
+  text-align: center;
+  font-size: rem(22);
+  font-weight: 700;
+  @include mq("m") {
+    margin-block-start: rem(50);
+    font-size: rem(30);
+  }
+}
+
+.p-recommend__lists {
+  margin-block-start: rem(11);
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(10);
+  @include mq("m") {
+    margin-block-start: rem(31);
+    margin-inline: auto;
+    max-width: rem(852);
+    row-gap: 0;
+    border: 1px solid $gray;
+    position: relative;
+    &::before {
+      position: absolute;
+      content: "";
+      width: 1px;
+      height: calc(100% - rem(43));
+      top: rem(43);
+      right: rem(125);
+      background-image: repeating-linear-gradient(0deg, #333333, #333333 3px, transparent 3px, transparent 6px);
+      background-position: left bottom;
+      background-repeat: repeat-x;
+      background-size: 1px 100%;
+      z-index: 2;
+    }
+  }
+}
+
+.p-recommend__heading {
+  display: none;
+  @include mq("m") {
+    padding-block-start: rem(8);
+    padding-block-end: rem(7);
+    display: grid;
+    grid-template-columns: rem(66) rem(610) rem(51) rem(125);
+    border-bottom: 1px solid $gray;
+    background: $blue;
+    place-items: center;
+  }
+}
+
+.p-recommend__heading-day {
+  letter-spacing: 0.05em;
+  color: $white;
+}
+
+.p-recommend__heading-schedule {
+  letter-spacing: 0.05em;
+  color: $white;
+}
+
+.p-recommend__heading-food {
+  letter-spacing: 0.05em;
+  color: $white;
+}
+
+.p-recommend__heading-stay {
+  letter-spacing: 0.05em;
+  color: $white;
+}
+
+.p-recommend__list {
+  @include mq("m") {
+    position: relative;
+    padding-block-start: rem(24);
+    padding-block-end: rem(26);
+    display: grid;
+    grid-template-columns: rem(66) rem(610) rem(51) rem(125);
+    background: $white;
+    &:not(:last-of-type) {
+      &::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 1px;
+        bottom: 0;
+        left: 0;
+        background-image: repeating-linear-gradient(90deg, #333333, #333333 3px, transparent 3px, transparent 6px);
+        background-position: left bottom;
+        background-repeat: repeat-x;
+        background-size: 100% 1px;
+      }
+    }
+  }
+}
+.p-recommend__list-label {
+  @include mq("m") {
+    display: none;
+  }
+}
+.p-recommend__list-body {
+  padding-block-start: rem(15);
+  padding-block-end: rem(4);
+
+  background: $white;
+  @include mq("m") {
+    display: contents;
+  }
+}
+
+.p-recommend__list-day {
+  padding: rem(2);
+  display: grid;
+  place-items: center;
+  width: rem(50);
+  height: rem(24);
+  font-weight: 400;
+  line-height: 1.2;
+  color: $white;
+  background: $blue;
+  @include mq("m") {
+    margin-block-start: rem(-16);
+    font-size: rem(16);
+    justify-self: center;
+    color: $gray;
+    background: unset;
+  }
+}
+
+.p-recommend__list-schedule {
+  position: relative;
+  padding-block-end: rem(15);
+  padding-inline: rem(15);
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(10);
+  &::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    left: 0;
+    bottom: 0;
+    background-image: linear-gradient(to right, rgba(51, 51, 51, 0.8) 1.2px, transparent 1.2px);
+    background-size: 2.5px 1px;
+    background-repeat: repeat-x;
+    background-position: left bottom;
+  }
+  @include mq("m") {
+    padding-block-end: 0;
+    padding-inline-start: rem(24);
+    padding-inline-end: rem(10);
+    align-self: center;
+    font-size: rem(14);
+    row-gap: rem(20);
+    &::before,
+    &::after {
+      position: absolute;
+      content: "";
+      width: 1px;
+      height: calc(100% + rem(24) + rem(26));
+      background-image: repeating-linear-gradient(0deg, #333333, #333333 3px, transparent 3px, transparent 6px);
+      background-position: left bottom;
+      background-repeat: repeat-x;
+      background-size: 1px 100%;
+    }
+    &::before {
+      left: 0;
+      top: rem(-24);
+    }
+    &::after {
+      top: rem(-24);
+      left: rem(610);
+    }
+  }
+}
+
+.p-recommend__list-schedule-item {
+  display: flex;
+  column-gap: rem(10);
+  @include mq("m") {
+    column-gap: rem(15);
+  }
+}
+
+.p-recommend__list-schedule-icon {
+  img {
+    width: rem(19);
+    height: rem(19);
+  }
+  @include mq("m") {
+    img {
+      width: rem(26);
+      height: rem(26);
+    }
+  }
+}
+
+.p-recommend__list-schedule-text {
+  @include mq("m") {
+    margin-block-start: rem(2);
+  }
+}
+
+.p-recommend__list-food {
+  position: relative;
+  padding-block: rem(5);
+  padding-inline: rem(15);
+  display: flex;
+  column-gap: rem(35);
+  &::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    left: 0;
+    bottom: 0;
+    background-image: linear-gradient(to right, rgba(51, 51, 51, 0.8) 1.2px, transparent 1.2px);
+    background-size: 2.5px 1px;
+    background-repeat: repeat-x;
+    background-position: left bottom;
+  }
+  @include mq("m") {
+    padding-block: 0;
+    padding-inline: 0;
+    align-self: center;
+    justify-self: center;
+    &::after {
+      display: none;
+    }
+  }
+}
+
+.p-recommend__list-food-text {
+  display: flex;
+  align-items: center;
+  column-gap: rem(4);
+  img {
+    width: rem(12);
+    height: rem(12);
+  }
+  @include mq("m") {
+    writing-mode: vertical-rl;
+    font-size: rem(16);
+    line-height: 1.3;
+    img {
+      width: rem(16);
+      height: rem(16);
+    }
+  }
+}
+
+.p-recommend__list-stay {
+  padding-block-start: rem(5);
+  padding-inline: rem(15);
+  display: flex;
+  column-gap: rem(21);
+  @include mq("m") {
+    padding-block-start: rem(0);
+    padding-inline: rem(10);
+    justify-self: center;
+  }
+}
+
+.p-recommend__list-stay-item {
+  display: flex;
+  align-items: center;
+  column-gap: rem(5);
+  @include mq("m") {
+    align-self: center;
+    flex-direction: column;
+    row-gap: rem(8);
+  }
+}
+
+.p-recommend__list-stay-icon {
+  img {
+    display: block;
+    width: rem(14);
+    height: rem(14);
+  }
+  @include mq("m") {
+    img {
+      width: rem(33);
+      height: rem(33);
+    }
+  }
+}
+
+.p-recommend__list-stay-text {
+  font-size: rem(14);
+  @include mq("m") {
+    text-align: center;
+    font-size: rem(12);
+  }
+}
+
+.p-recommend__list-stay-text--bar {
+  width: rem(11);
+  height: rem(1);
+  background: $gray;
+  @include mq("m") {
+    width: rem(30);
+  }
+}

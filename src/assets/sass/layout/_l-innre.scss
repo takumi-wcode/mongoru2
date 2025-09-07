@@ -1,0 +1,10 @@
+@use "../global/index" as *;
+
+.l-inner {
+  padding-inline: rem($sp-sidePadding);
+  margin-inline: auto;
+  @include mq("m") {
+    padding-inline: rem($pc-sidePadding);
+    max-width: calc(rem($pc-inner) + rem($pc-sidePadding) * 2);
+  }
+}

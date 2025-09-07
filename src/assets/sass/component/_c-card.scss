@@ -1,0 +1,78 @@
+@use "../global/index" as *;
+.c-card {
+  padding: rem(10);
+  background: $white;
+  box-shadow: 3px 3px 4px 0px rgba(51, 51, 51, 0.3);
+  @include mq("m") {
+    padding-block: 0px;
+    padding-inline-start: 0px;
+    padding-inline-end: rem(30);
+    display: grid;
+    grid-template-columns: minmax(250px, rem(330)) 1fr;
+    grid-template-areas:
+      "img title"
+      "img price"
+      "img text";
+    column-gap: rem(25);
+  }
+}
+.c-card__img {
+  display: block;
+  img {
+    object-fit: cover;
+    aspect-ratio: 330/220;
+    height: auto;
+  }
+  @include mq("m") {
+    grid-area: img;
+    height: fit-content;
+    img {
+      border: 10px solid $white;
+      aspect-ratio: 330/270;
+    }
+  }
+}
+.c-card__title {
+  margin-block-start: rem(10);
+  font-size: rem(18);
+  font-weight: 700;
+  span {
+    letter-spacing: 1.8px;
+  }
+  @include mq("m") {
+    margin-block-start: rem(20);
+    grid-area: title;
+    font-size: rem(24);
+  }
+}
+
+.c-card__price {
+  margin-block-start: rem(5);
+  text-align: right;
+  font-size: rem(18);
+  font-weight: 700;
+  color: $red;
+  @include mq("m") {
+    margin-block-start: rem(-25);
+    grid-area: price;
+    font-size: rem(24);
+  }
+}
+
+.c-card__text {
+  margin-block-start: rem(10);
+  @include mq("m") {
+    margin-block-start: rem(-7);
+    grid-area: text;
+  }
+}
+.c-card__text--small {
+  font-size: rem(13);
+  translate: 0 2px;
+  @include mq("m") {
+    padding-block-end: rem(10);
+    translate: 0 7px;
+    font-size: rem(16);
+    font-weight: 700;
+  }
+}

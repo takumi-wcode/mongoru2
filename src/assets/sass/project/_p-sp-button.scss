@@ -1,0 +1,27 @@
+@use "../global/index" as *;
+.p-sp-button {
+  background: #fff;
+  opacity: 1;
+  transition: opacity 0.5s, translate 0.5s;
+  @include mq("m") {
+    display: none;
+  }
+  &.is-invisible {
+    opacity: 0;
+    translate: 0 110%;
+  }
+}
+
+.p-sp-button__inner {
+  text-align: center;
+}
+
+.p-sp__link {
+  display: block;
+  padding-block: rem(7);
+  padding-inline: rem(10);
+  color: $blue;
+  font-size: rem(24);
+  font-weight: 700;
+  border: 5px solid $blue;
+}

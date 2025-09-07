@@ -1,0 +1,7 @@
+@use "../global/index" as *;
+.l-side-button {
+  position: fixed;
+  right: rem(40);
+  bottom: rem(40);
+  @include layer(bottom-fix-bottom);
+}

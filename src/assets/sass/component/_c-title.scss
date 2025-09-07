@@ -1,0 +1,119 @@
+@use "../global/index" as *;
+
+.c-title__main {
+  position: relative;
+  font-size: rem(22);
+  font-weight: 700;
+  width: fit-content;
+  margin-inline: auto;
+  @include mq("m") {
+    font-size: rem(30);
+  }
+}
+.c-title__deco {
+  position: absolute;
+  rotate: -13.653deg;
+  font-size: rem(14);
+  font-weight: 500;
+  letter-spacing: 0.42px;
+  font-family: $font-family-jp;
+  white-space: nowrap;
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("../../img/title-line.webp") no-repeat center center / contain;
+    left: 50%;
+    translate: -50% 0;
+    bottom: rem(-17);
+    rotate: 13.653deg;
+  }
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: 0.6px;
+    rotate: -15.566deg;
+    &::after {
+      rotate: 15.566deg;
+      bottom: rem(-25);
+    }
+  }
+}
+.c-title__sub {
+  position: relative;
+  font-size: rem(22);
+  font-weight: 700;
+  width: fit-content;
+  margin-inline: auto;
+  &::before {
+    content: "";
+    position: absolute;
+    background: url("../../img/title-deco-l.webp") no-repeat center center / contain;
+    width: rem(26);
+    height: rem(36);
+    bottom: rem(3);
+    left: rem(-25);
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("../../img/title-deco-r.webp") no-repeat center center / contain;
+    width: rem(24);
+    height: rem(41);
+    top: 0;
+    right: rem(-30);
+  }
+  @include mq("m") {
+    font-size: rem(30);
+    line-height: 1.5;
+    &::before {
+      width: rem(33);
+      height: rem(47);
+      bottom: rem(1);
+      left: rem(-43);
+    }
+    &::after {
+      width: rem(34);
+      height: rem(46.996);
+      top: 0;
+      right: rem(-35);
+    }
+  }
+}
+
+.c-title__num {
+  font-family: $font-family-en;
+  font-size: rem(30);
+  font-weight: 500;
+  letter-spacing: 3px;
+  @include mq("m") {
+    font-size: rem(42);
+    letter-spacing: 4.2px;
+  }
+}
+
+.c-title--deco-2 {
+  text-align: center;
+  font-size: rem(18);
+  font-weight: 700;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  column-gap: rem(10);
+  justify-content: center;
+  align-items: center;
+  &::before,
+  &::after {
+    content: "";
+    display: block;
+    background: center / contain no-repeat url("../../img/title-deco--2.webp");
+    width: rem(52);
+    height: rem(20);
+  }
+  @include mq("m") {
+    font-size: rem(30);
+    column-gap: rem(15);
+    &::before,
+    &::after {
+      width: rem(125);
+      height: rem(46);
+    }
+  }
+}

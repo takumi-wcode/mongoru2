@@ -1,0 +1,14 @@
+@use "../global/index" as *;
+
+.l-section {
+  padding-block: rem(60);
+  &.l-section-sp--40 {
+    padding-block: rem(40);
+  }
+  @include mq("m") {
+    padding-block: rem(90);
+    &.l-section-sp--40 {
+      padding-block: rem(90);
+    }
+  }
+}

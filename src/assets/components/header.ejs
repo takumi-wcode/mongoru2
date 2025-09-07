@@ -1,0 +1,44 @@
+<header class="p-header l-header">
+  <div class="p-header__inner l-inner">
+    <nav class="p-header__nav">
+      <ul class="p-header__list">
+        <li class="p-header__item">
+          <a class="p-header__link" href="#" aria-label="ホーム">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="16" viewBox="0 0 20 16" aria-hidden="true" focusable="false">
+              <title>ホームアイコン</title>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M9.74359 0H7.17949L0 6V16H20V6L13.3333 0H11.2821H9.74359Z" fill="currentColor" />
+              <rect x="7.17947" y="8" width="4.10256" height="7" />
+              <line x1="7.70514" y1="15" x2="7.70514" y2="8" stroke="#3D7C89" />
+              <line x1="8.20514" y1="8.5" x2="11.2821" y2="8.5" stroke="#3D7C89" />
+            </svg>
+          </a>
+        </li>
+        <li class="p-header__item">
+          <a class="p-header__link" href="#">アクティビティ </a>
+        </li>
+        <li class="p-header__item">
+          <a class="p-header__link" href="#camp">キャンプについて</a>
+        </li>
+      </ul>
+    </nav>
+    <h1 class="p-header__logo">
+      <a href="#"><img src="/img/logo.webp" alt="Mongolia Balloon Camp" width="114" height="50" loading="lazy" /></a>
+    </h1>
+    <nav class="p-header__nav">
+      <ul class="p-header__list">
+        <% navLinks.forEach(link => { %>
+        <li class="p-header__item">
+          <a class="p-header__link" href="<%= link.href %>"><%= link.label %></a>
+        </li>
+        <% }) %>
+      </ul>
+    </nav>
+    <button class="p-header__icon js-drawer-icon" aria-label="メニュー">
+      <span class="p-header__icon--bar">
+        <span class="p-header__icon--bar1"></span>
+        <span class="p-header__icon--bar2"></span>
+        <span class="p-header__icon--bar3"></span>
+      </span>
+    </button>
+  </div>
+</header>

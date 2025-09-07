@@ -1,0 +1,385 @@
+@use "../global/index" as *;
+.p-contact {
+  background: $beige;
+  overflow: hidden;
+}
+
+
+.p-contact__title {
+  column-gap: rem(15);
+}
+
+.p-contact__content {
+  margin-block-start: rem(31);
+  @include mq("m") {
+    margin-block-start: rem(58);
+  }
+}
+
+.p-contact__form {
+  display: grid;
+  row-gap: rem(15);
+  @include mq("m") {
+    margin-inline: auto;
+    max-width: rem(752);
+    row-gap: rem(29);
+  }
+}
+
+.p-contact__form-field {
+  display: grid;
+  row-gap: rem(4);
+  @include mq("m") {
+    grid-template-columns: rem(266) 1fr;
+    column-gap: rem(25);
+    &:has(.p-contact__form-checkboxs) {
+      margin-block-start: rem(7);
+    }
+    &:has(.p-contact__form-checkboxs--2) {
+      margin-block-start: rem(11);
+      grid-template-columns: auto;
+      row-gap: rem(15);
+    }
+    &:has(.p-contact__form-textarea) {
+      grid-template-columns: auto;
+      row-gap: rem(15);
+    }
+  }
+}
+
+.p-contact__form-head {
+  display: flex;
+  align-items: center;
+  column-gap: rem(10);
+  @include mq("m") {
+    justify-content: space-between;
+  }
+}
+
+.p-contact__form-label {
+  font-weight: 700;
+  @include mq("m") {
+    font-size: rem(24);
+  }
+}
+
+.p-contact__form-tag {
+  padding-inline: rem(3);
+  font-size: rem(12);
+  font-weight: 500;
+  color: $white;
+  background: $blue;
+  border-radius: 1px;
+  @include mq("m") {
+    padding-inline: rem(6);
+    padding-block-end: rem(2);
+    font-size: rem(16);
+    font-weight: 700;
+    border-radius: 3px;
+  }
+}
+
+.p-contact__form-text {
+  padding-inline: rem(10);
+  padding-block-start: rem(6);
+  padding-block-end: rem(7);
+  color: #333;
+  font-weight: 400;
+  line-height: 1.5;
+  border-radius: 3px;
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  background: $white;
+  &::placeholder {
+    color: rgba(51, 51, 51, 0.3);
+    font-size: rem(14);
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  &:focus {
+    outline: 1px solid $blue;
+  }
+  @include mq("m") {
+    padding-inline: rem(27);
+    padding-block-start: rem(9);
+    padding-block-end: rem(8);
+    &::placeholder {
+      color: rgba(51, 51, 51, 0.3);
+      font-size: rem(20);
+    }
+  }
+}
+.p-contact__form-textarea {
+  padding-inline: rem(10);
+  padding-block-start: rem(6);
+  padding-block-end: rem(7);
+  min-height: rem(160);
+  color: #333;
+  font-weight: 400;
+  line-height: 1.5;
+  border-radius: 8px;
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  background: $white;
+  resize: vertical;
+  &:focus {
+    outline: 1px solid $blue;
+  }
+  @include mq("m") {
+    min-height: rem(226);
+    padding-inline: rem(27);
+    padding-block-start: rem(8);
+    padding-block-end: rem(7);
+  }
+}
+.p-contact__form-fieldset {
+  display: contents;
+}
+
+.p-contact__form-checkboxs {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: rem(25);
+  row-gap: rem(5);
+  align-items: center;
+  @include mq("m") {
+    column-gap: rem(40);
+  }
+}
+.p-contact__form-checkboxs--2 {
+  column-gap: rem(10);
+  @include mq("m") {
+    column-gap: rem(30);
+  }
+}
+
+.p-contact__form-checkbox-input {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  clip: rect(0, 0, 0, 0);
+  overflow: hidden;
+  &:checked {
+    + .p-contact__form-checkbox-label {
+      &::after {
+        opacity: 1;
+      }
+    }
+  }
+  &:focus {
+    + .p-contact__form-checkbox-label {
+      &::before {
+        outline: 1px solid $blue;
+      }
+    }
+  }
+}
+
+.p-contact__form-checkbox-label {
+  position: relative;
+  padding-inline-start: rem(25);
+  transition: opacity 0.2s;
+  &::before {
+    content: "";
+    position: absolute;
+    width: rem(18);
+    height: rem(18);
+    border: 0.748px solid rgba(51, 51, 51, 0.5);
+    background: $white;
+    left: 0;
+    bottom: 0;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    background: $blue;
+    width: rem(14);
+    height: rem(14);
+    clip-path: polygon(80% 0, 100% 0, 100% 100%, 50% 100%, 50% 80%, 80% 80%);
+    rotate: 45deg;
+    left: 0;
+    bottom: rem(5);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+  @include mq("m") {
+    padding-inline-start: rem(40);
+    font-size: rem(20);
+
+    &::before {
+      width: rem(25);
+      height: rem(25);
+    }
+    &::after {
+      width: rem(20);
+      height: rem(20);
+      bottom: rem(8);
+    }
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.9;
+      cursor: pointer;
+    }
+  }
+}
+
+.p-contact__form-label-info {
+  margin-inline-start: rem(-4);
+  font-size: rem(12);
+  font-weight: 400;
+  @include mq("m") {
+    margin-inline-start: rem(-7);
+    font-size: rem(20);
+    line-height: 1.5;
+  }
+}
+
+.p-contact__form-submit {
+  margin-block-start: rem(9);
+  margin-inline: auto;
+  padding-block-start: rem(13);
+  padding-block-end: rem(12);
+  width: rem(170);
+  font-size: rem(16);
+  font-weight: 700;
+  line-height: normal;
+  color: $white;
+  background: $blue;
+  border-radius: 5px;
+  border: 1px solid $blue;
+  transition: color 0.3s, background 0.3s;
+  &:focus {
+    outline: 1px solid $blue;
+  }
+  @include mq("m") {
+    margin-block-start: 0;
+    padding-block-start: rem(21);
+    padding-block-end: rem(19);
+    font-size: rem(20);
+    line-height: 1.5;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      cursor: pointer;
+      color: $blue;
+      background: $white;
+    }
+  }
+}
+
+.p-contact__buttons {
+  margin-block-start: rem(40);
+  max-width: rem(300);
+  margin-inline: auto;
+  display: grid;
+  row-gap: rem(15);
+  @include mq("m") {
+    max-width: 100%;
+    margin-block-start: rem(50);
+    grid-template-columns: repeat(2, rem(300));
+    justify-content: center;
+    column-gap: rem(50);
+  }
+}
+
+.p-contact__button {
+  border-radius: 10px;
+  background: $white;
+  box-shadow: 3px 4px 4px 0 rgba(51, 51, 51, 0.3);
+}
+
+.p-contact__button--tel {
+  padding-block-start: rem(20);
+  padding-block-end: rem(9);
+  .p-contact__button-info {
+    &::before {
+      background: center / contain no-repeat url("../../img/icon-tel.webp");
+    }
+  }
+  .p-contact__button-text-main {
+    letter-spacing: 0.1em;
+  }
+  @include mq("m") {
+    padding-block-start: rem(27);
+    padding-block-end: rem(9);
+    .p-contact__button-text-main {
+      letter-spacing: 0.05em;
+    }
+  }
+}
+.p-contact__button--email {
+  padding-block-start: rem(20);
+  padding-block-end: rem(29);
+  transition: opacity 0.3s;
+  .p-contact__button-info {
+    &::before {
+      background: center / contain no-repeat url("../../img/icon-email.webp");
+    }
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+  @include mq("m") {
+    padding-block-start: rem(27);
+    padding-block-end: rem(48);
+  }
+}
+
+.p-contact__button-info {
+  position: relative;
+  font-size: rem(16);
+  width: fit-content;
+  margin-inline: auto;
+  &::before {
+    content: "";
+    position: absolute;
+    width: rem(30);
+    height: rem(30);
+    top: 50%;
+    left: rem(-42);
+    translate: 0 -50%;
+  }
+  @include mq("m") {
+    padding-inline-start: rem(44);
+    font-size: rem(20);
+
+    &::before {
+      width: rem(36);
+      height: rem(36);
+      left: 0;
+    }
+  }
+}
+
+.p-contact__button-text-main {
+  margin-block-start: rem(10);
+  text-align: center;
+  font-size: rem(24);
+  font-weight: 700;
+  @include mq("m") {
+    margin-block-start: rem(18);
+  }
+}
+
+.p-contact__button-text-sub {
+  padding-inline-end: rem(15);
+  text-align: right;
+  @include mq("m") {
+    margin-block-start: rem(2);
+    padding-inline-end: rem(17);
+    font-size: rem(16);
+  }
+}
+
+.p-contact__form-bottom-text {
+  margin-block-start: rem(15);
+  max-width: rem(300);
+  margin-inline: auto;
+  font-size: rem(12);
+  @include mq("m") {
+    margin-block-start: rem(20);
+    max-width: rem(644);
+    font-size: rem(14);
+  }
+}

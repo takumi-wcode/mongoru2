@@ -1,0 +1,6 @@
+@use "../global/index" as *;
+.u-lineheight__170 {
+  @include mq("m") {
+    line-height: 1.7;
+  }
+}

@@ -1,0 +1,437 @@
+@use "../global/index" as *;
+.p-tour {
+  background: $beige;
+  @include mq("m") {
+    padding-block-end: rem(166);
+  }
+}
+
+.p-tour__top-title-deco {
+  top: rem(-37);
+  left: rem(-20);
+  &::after {
+    bottom: rem(-23);
+    width: rem(130);
+    height: rem(46.381);
+  }
+  @include mq("m") {
+    top: rem(-50);
+    left: rem(-98);
+    rotate: -14.5deg;
+    &::after {
+      rotate: 14deg;
+      bottom: rem(-32);
+      width: rem(179);
+      height: rem(64);
+    }
+  }
+}
+.p-tour__title-main {
+  display: block;
+}
+
+.p-tour__question {
+  margin-block-start: rem(30);
+  padding-block-start: rem(55);
+  position: relative;
+  z-index: 1;
+  max-width: rem(330);
+  margin-inline: auto;
+  @include mq("m") {
+    margin-block-start: rem(46);
+  }
+}
+
+.p-tour__question-img {
+  text-align: center;
+  img {
+    width: rem(84);
+    height: rem(118);
+  }
+  @include mq("m") {
+    padding-inline-end: rem(18);
+    img {
+      width: rem(109);
+      height: rem(154);
+    }
+  }
+}
+
+.p-tour__question-text {
+  text-align: center;
+  font-size: rem(12);
+  line-height: normal;
+  @include mq("m") {
+    font-size: rem(14);
+    line-height: calc(25 / 14);
+  }
+}
+
+.p-tour__question-text--1 {
+  padding-block-start: rem(5);
+  position: absolute;
+  top: rem(31);
+  left: rem(6);
+  display: grid;
+  place-items: center;
+  &::after {
+    content: "";
+    position: absolute;
+    background: center/ contain no-repeat url("../../img/tour-img-2.webp");
+    width: rem(121);
+    height: rem(120);
+    z-index: -1;
+  }
+  @include mq("m") {
+    padding-block-start: rem(13);
+    padding-inline-end: rem(10);
+    top: rem(24);
+    left: rem(-47);
+    &::after {
+      background: center/ contain no-repeat url("../../img/tour-img-2-pc.webp");
+      width: rem(151.996);
+      height: rem(137);
+    }
+  }
+}
+
+.p-tour__question-text--2 {
+  padding-block-end: rem(10);
+  position: absolute;
+  top: rem(18);
+  right: rem(68);
+  display: grid;
+  place-items: center;
+  &::after {
+    content: "";
+    position: absolute;
+    background: center/ contain no-repeat url("../../img/tour-img-3.webp");
+    width: rem(71);
+    height: rem(80.0002);
+    z-index: -1;
+  }
+  @include mq("m") {
+    padding-block-end: 0;
+    top: rem(24);
+    right: rem(55);
+    &::after {
+      background: center/ contain no-repeat url("../../img/tour-img-3-pc.webp");
+      width: rem(88);
+      height: rem(99.002);
+    }
+  }
+}
+
+.p-tour__question-text--3 {
+  padding-inline-start: rem(12);
+  padding-block-end: rem(9);
+  position: absolute;
+  bottom: rem(20);
+  right: rem(10);
+  display: grid;
+  place-items: center;
+  &::after {
+    content: "";
+    position: absolute;
+    background: center/ contain no-repeat url("../../img/tour-img-4.webp");
+    width: rem(116.003);
+    height: rem(100);
+    z-index: -1;
+  }
+  @include mq("m") {
+    padding-block-end: 0;
+    padding-inline-start: rem(18);
+    bottom: rem(29);
+    right: rem(-39);
+    &::after {
+      background: center/ contain no-repeat url("../../img/tour-img-4-pc.webp");
+      width: rem(151.004);
+      height: rem(128);
+    }
+  }
+}
+
+.p-tour__info {
+  text-align: center;
+  margin-block-start: rem(21);
+  line-height: normal;
+  @include mq("m") {
+    margin-block-start: rem(63);
+    font-size: rem(20);
+    line-height: 1.5;
+  }
+}
+
+.p-tour__top-card {
+  margin-block-start: rem(20);
+  @include mq("m") {
+    margin-block-start: rem(29);
+  }
+  .c-card__price {
+    @include mq("m") {
+      margin-block-start: rem(-11);
+    }
+  }
+}
+
+.p-tour__bottom-title {
+  position: relative;
+  margin-block-start: rem(59);
+  width: fit-content;
+  margin-inline: auto;
+  @include mq("m") {
+    margin-block-start: rem(80);
+  }
+}
+
+.p-tour__bottom-title-main {
+  text-align: center;
+  font-size: rem(22);
+  font-weight: 700;
+  @include mq("m") {
+    font-size: rem(30);
+    line-height: calc(40 / 30);
+  }
+}
+
+.p-tour__bottom-title-sub {
+  position: absolute;
+  top: rem(-2);
+  left: rem(-52);
+  font-size: rem(12);
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: rem(8);
+  span {
+    position: relative;
+    rotate: -14.714deg;
+    &::after {
+      content: "";
+      position: absolute;
+      background: center/ contain no-repeat url("../../img/title-line-2.png");
+      width: rem(54);
+      height: rem(13.06);
+      left: rem(-7);
+      bottom: rem(-7);
+      rotate: 14deg;
+    }
+  }
+  @include mq("m") {
+    top: rem(-17);
+    left: rem(-94);
+    font-size: rem(18);
+    row-gap: rem(16);
+    span {
+      &::after {
+        width: rem(91.811);
+        height: rem(22.947);
+        left: rem(-11);
+        bottom: rem(-11);
+        rotate: 14deg;
+      }
+    }
+  }
+}
+
+.p-tour__cards {
+  margin-block-start: rem(30);
+  width: 100vw;
+  margin-inline: calc(50% - 50vw) auto;
+  @include mq("m") {
+    margin-block-start: rem(61);
+    width: 100%;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: rem(30);
+  }
+}
+.p-tour__card__swiper {
+  padding-inline: rem(20);
+  @include mq("m") {
+    display: contents;
+  }
+}
+.p-tour__card__swiper-wrapper {
+  padding-block-end: rem(10);
+  @include mq("m") {
+    display: contents;
+  }
+}
+.p-tour__card__swiper-slide {
+}
+.p-tour__bottom-card {
+  min-height: rem(451);
+  max-width: 500px;
+  margin-inline: auto;
+  .c-card__price {
+    padding-inline-end: rem(11);
+  }
+  @include mq("m") {
+    min-height: unset;
+    max-width: 100%;
+    .c-card__title {
+      margin-block-start: rem(24);
+    }
+    .c-card__price {
+      margin-block-start: rem(-13);
+      padding-inline-end: 0;
+      font-size: rem(22);
+    }
+    .c-card__text {
+      margin-block-start: rem(-16);
+    }
+  }
+}
+.p-tour__bottom-card--1 {
+  @include mq("m") {
+    .c-card__img {
+      img {
+        object-fit: cover;
+        aspect-ratio: 330/220;
+        height: auto;
+      }
+    }
+  }
+}
+.p-tour__bottom-card--2 {
+  @include mq("m") {
+    .c-card__img {
+      img {
+        object-fit: cover;
+        aspect-ratio: 330/220;
+        height: auto;
+      }
+    }
+  }
+}
+.p-tour__bottom-card--3 {
+  @include mq("m") {
+    .c-card__img {
+      img {
+        object-fit: cover;
+        aspect-ratio: 330/250;
+        height: auto;
+      }
+    }
+    .c-card__price {
+      margin-block-start: rem(-42);
+    }
+    .c-card__text {
+      margin-block-start: rem(-16);
+    }
+  }
+}
+.p-tour__card__swiper-pagination {
+  margin-block-start: rem(10);
+  display: flex;
+  justify-content: center;
+  column-gap: rem(10);
+  .swiper-pagination-bullet {
+    width: rem(10);
+    height: rem(10);
+    border-radius: 10px;
+    background: rgba(51, 51, 51, 0.3);
+  }
+  .swiper-pagination-bullet-active {
+    background: #333;
+  }
+  @include mq("m") {
+    display: none;
+  }
+}
+.p-tour__bottom-text {
+  margin-block-start: rem(74);
+  font-size: rem(12);
+  text-align: center;
+  @include mq("m") {
+    display: none;
+  }
+}
+.p-tour__description {
+  position: relative;
+  margin-block-start: rem(30);
+  padding-block-start: rem(14);
+  padding-block-end: rem(11);
+  padding-inline: rem(12);
+  border: 0.7px solid $blue;
+  background: $white;
+  @include mq("m") {
+    margin-block-start: rem(50);
+    max-width: rem(740);
+    margin-inline: auto;
+    padding-block-start: rem(22);
+    padding-block-end: rem(17);
+    padding-inline: rem(40);
+  }
+}
+
+.p-tour__description-deco-l {
+  position: absolute;
+  width: rem(75);
+  height: rem(112);
+  background: center / contain no-repeat url(/assets/img/tour-desc-deco-l.webp);
+  top: rem(-87);
+  left: rem(-14);
+  @include mq("m") {
+    rotate: 16.97deg;
+    top: unset;
+    bottom: rem(-86);
+    left: rem(-84);
+    width: rem(141);
+    height: rem(189);
+    &::before {
+      content: "＼皆様のお越しを／";
+      position: absolute;
+      white-space: nowrap;
+      top: rem(67);
+      left: rem(-76);
+      rotate: -42.194deg;
+      font-size: rem(14);
+      font-weight: 400;
+
+      color: #000;
+    }
+  }
+}
+
+.p-tour__description-text {
+  @include mq("m") {
+    font-size: rem(20);
+    text-align: center;
+  }
+}
+
+.p-tour__description-deco-r {
+  position: absolute;
+  width: rem(91);
+  height: rem(85);
+  background: center / contain no-repeat url(/assets/img/tour-desc-deco-r.webp);
+  top: rem(-69);
+  right: rem(-10);
+  @include mq("m") {
+    rotate: -12.978deg;
+    top: unset;
+    bottom: rem(-81);
+    right: rem(-55);
+    width: rem(182.296);
+    height: rem(152);
+    &::before {
+      content: "＼お待ちしています！／";
+      top: rem(34);
+      right: rem(-87);
+      white-space: nowrap;
+      position: absolute;
+      rotate: 38.04deg;
+      font-size: rem(14);
+      font-weight: 400;
+
+      color: #000;
+    }
+  }
+  @include mq("l") {
+    right: rem(-73);
+  }
+}

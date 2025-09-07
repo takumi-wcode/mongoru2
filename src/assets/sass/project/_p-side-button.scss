@@ -1,0 +1,31 @@
+@use "../global/index" as *;
+.p-side-button {
+  display: none;
+  @include mq("m") {
+    background: center/ contain no-repeat url("../../img/scroll-top.webp");
+    padding-block-start: rem(33);
+    padding-block-end: rem(97);
+    padding-inline: rem(10);
+    display: block;
+    text-align: center;
+    font-size: rem(18);
+    font-weight: 700;
+    line-height: 1.8;
+    color: #214e34;
+    transition: translate 0.4s ease-in-out;
+    &::after {
+      content: "";
+      position: absolute;
+      background: center/ contain no-repeat url("../../img/scroll-top-arrow.webp");
+      width: rem(21);
+      height: rem(21);
+      top: rem(98);
+      right: rem(29);
+    }
+    @media (any-hover: hover) {
+      &:hover {
+        translate: 0 -10px;
+      }
+    }
+  }
+}
